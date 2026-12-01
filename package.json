@@ -1,0 +1,8 @@
+{
+  "name": "fastest-top-10-word-counter",
+  "private": true,
+  "version": "1.0.0",
+  "type": "commonjs",
+  "description": "make.fun bounty entry: fastest top-10 word counter (stdin -> stdout).",
+  "license": "MIT"
+}
